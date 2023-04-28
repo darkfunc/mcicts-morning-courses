@@ -4,7 +4,7 @@ const courses = {
 	"fund": {
 		courseName: "Fundementals Of ICT",
 		courseLink: "",
-		instructor: "",
+		instructor: "Kalhara Gunawardhana",
 		time: "Monday at 6.30 AM to 7.15 AM",
 		description: ""
 	},
@@ -18,14 +18,14 @@ const courses = {
 	"video": {
 		courseName: "Video Editing",
 		courseLink: "",
-		instructor: "",
+		instructor: "Vihain Bodiyabadu",
 		time: "Wednesday at 6.30 AM to 7.15 AM",
 		description: ""
 	},
 	"office": {
 		courseName: "Microsoft Office",
 		courseLink: "",
-		instructor: "",
+		instructor: "Sasiru Himan",
 		time: "Thursday at 6.30 AM to 7.15 AM",
 		description: ""
 	},
