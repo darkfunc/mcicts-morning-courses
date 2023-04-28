@@ -10,7 +10,7 @@ const courses = {
 	},
 	"web": {
 		courseName: "Web Design",
-		courseLink,
+		courseLink:"",
 		instructor: "Sihilel Himsara",
 		time: "Tuesday at 6.30 AM to 7.15 AM",
 		description: ""
