@@ -3,28 +3,28 @@
 const courses = {
 	"fund": {
 		courseName: "Fundementals Of ICT",
-		courseLink:"",
+		courseLink: "",
 		instructor: "",
 		time: "Monday at 6.30 AM to 7.15 AM",
 		description: ""
 	},
 	"web": {
 		courseName: "Web Design",
-		courseLink:"",
+		courseLink: "",
 		instructor: "Sihilel Himsara",
 		time: "Tuesday at 6.30 AM to 7.15 AM",
 		description: ""
 	},
 	"video": {
 		courseName: "Video Editing",
-		courseLink:"",
+		courseLink: "",
 		instructor: "",
 		time: "Wednesday at 6.30 AM to 7.15 AM",
 		description: ""
 	},
 	"office": {
 		courseName: "Microsoft Office",
-		courseLink:"",
+		courseLink: "",
 		instructor: "",
 		time: "Thursday at 6.30 AM to 7.15 AM",
 		description: ""
@@ -34,7 +34,7 @@ const courses = {
 
 //Code returning function
 
-function returnText(courseName,courseLink, time, instructor, description) {
+function returnText(courseName, courseLink, time, instructor, description) {
 	let icon = ""
 	switch (courseName) {
 		case "Fundementals Of ICT":
@@ -74,7 +74,7 @@ buttons.forEach(btn => {
 	btn.addEventListener('click', (b) => {
 		let wrapper = document.querySelector('.wrapper');
 		let course = courses[b.currentTarget.id];
-		wrapper.innerHTML = returnText(course.courseName,courseLink, course.time, course.instructor, course.description)
+		wrapper.innerHTML = returnText(course.courseName, courseLink, course.time, course.instructor, course.description)
 		wrapper.classList.remove('hidden')
 		document.querySelector('.container').classList.add('hidden');
 	})
