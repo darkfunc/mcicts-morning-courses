@@ -74,7 +74,7 @@ buttons.forEach(btn => {
 	btn.addEventListener('click', (b) => {
 		let wrapper = document.querySelector('.wrapper');
 		let course = courses[b.currentTarget.id];
-		wrapper.innerHTML = returnText(course.courseName, courseLink, course.time, course.instructor, course.description)
+		wrapper.innerHTML = returnText(course.courseName, course.courseLink, course.time, course.instructor, course.description)
 		wrapper.classList.remove('hidden')
 		document.querySelector('.container').classList.add('hidden');
 	})
