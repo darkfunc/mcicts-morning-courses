@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+:root {
+	--skin-color: #FFCE4F;
+	--bg-color: #1E1E1E;
+	--color: #fff;
+	--div-color: #2C2C2C;
+	--shadow-color: rgba(0, 0, 0, 0.25);
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.hidden {
+	display: none !important;
+	visibility: hidden !important;
+}
+
+a {
+	text-decoration: none;
+	color: var(--color);
+}
+
+/*Aquire Bold Font*/
+@font-face {
+	font-family: Aquire;
+	src: url("../fonts/AquireBold-8Ma60.woff") format(woff)
+}
+
+body {
+	background-color: var(--bg-color);
+	color: var(--color);
+	font-family: Poppins, 'sans-serif';
+}
+
+header {
+	text-align: center;
+	font-family: Aquire;
+	font-size: 0.8rem;
+	padding: 40px 20px;
+	animation: fade 2s linear;
+}
+
+header h1 span {
+	background: var(--skin-color);
+	color: #000;
+	padding: 0 4px;
+}
+
+.container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.container .text-content {
+	color: #dfdfdfdf;
+	font-family: Poppins, 'sans-serif';
+	text-align: center;
+}
+
+.container .content {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	padding: 40px 20px;
+}
+
+.container .content div {
+	width: 190px;
+	height: 190px;
+	background-color: var(--div-color);
+	/*	text-align:center;*/
+	margin: 1rem;
+	box-shadow: 0 0 8px var(--shadow-color), 0 0 8px var(--shadow-color);
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;
+	padding: 40px 0;
+	border-radius: 10px;
+	cursor: pointer;
+}
+
+.container .content div:hover {
+	box-shadow: 0 0 18px var(--shadow-color), 0 0 18px var(--shadow-color);
+}
+
+.container .content div:hover>i {
+	animation: fade 2s linear;
+}
+
+.container .content div i {
+	font-size: 4rem;
+	color: var(--skin-color);
+}
+
+.container .content div span {
+	font-family: Aquire;
+	font-size: 0.9rem;
+	text-align: center;
+}
+
+footer {
+	display: flex;
+	flex-direction: row;
+	position: static;
+	left: 0;
+	right: 0;
+	width: 200px;
+	margin: 0 auto;
+	bottom: 0;
+	align-items: center;
+	justify-content: center;
+}
+
+footer img:first-child {
+	width: 60px;
+	height: 60px;
+}
+
+footer img:last-child {
+	width: 80px;
+	height: 80px;
+}
+
+.wrapper .content {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.wrapper .content h2 {
+	font-family: Aquire;
+	color: var(--skin-color);
+	font-size: 2rem;
+	text-decoration: underline;
+}
+
+.wrapper .content .thumbnail {
+	width: 250px;
+	height: 300px;
+	justify-content: space-between;
+	padding: 50px 20px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background-color: var(--div-color);
+	margin: 30px auto;
+	border-radius: 20px;
+	box-shadow: 0 0 16px var(--shadow-color), 0 0 16px var(--shadow-color);
+}
+
+.wrapper .content .thumbnail i {
+	font-size: 6.4rem;
+	color: var(--skin-color);
+}
+
+.wrapper .content .thumbnail span {
+	font-family: Aquire;
+	font-size: 1.6rem;
+	text-align: center;
+}
+
+.wrapper .content .text-content {
+	width: 80%;
+	text-align: center;
+}
+
+.wrapper .content .text-content button {
+	margin: 50px auto;
+	background-color: var(--div-color);
+	border: 2px solid var(--skin-color);
+	border-radius: 10px;
+	padding: 8px;
+	color: var(--color);
+	cursor: pointer;
+	font-family: Poppins, 'cursive';
+	text-transform: capitalize;
+}
+
+.wrapper .content .description {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.wrapper .content .description p {
+	margin: 0 20px 20px 20px;
+	color: var(--skin-color);
+	font-weight: bolder;
+}
+
+@keyframes fade {
+	0% {
+		opacity: 0;
+	}
+
+	25% {
+		opacity: 0.25;
+	}
+
+	50% {
+		opacity: 0.5;
+	}
+
+	100% {
+		opacity: 1;
+	}
+}
