@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
 
 :root {
-	--skin-color: #FFCE4F;
+	--skin-color: /*#FFCE4F*/ #fbac07;
 	--bg-color: #1E1E1E;
 	--color: #fff;
 	--div-color: #2C2C2C;
