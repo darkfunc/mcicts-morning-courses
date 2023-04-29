@@ -43,7 +43,9 @@ header {
 	padding: 40px 20px;
 	animation: fade 2s linear;
 }
-
+header h1{
+	cursor: pointer;
+}
 header h1 span {
 	background: var(--skin-color);
 	color: #000;
