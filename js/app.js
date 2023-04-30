@@ -47,7 +47,7 @@ function returnText(courseName, courseLink, time, instructor, description) {
 			icon = `<i class='bx bx-camera-movie'></i>`
 			break;
 		case "Microsoft Office":
-			icon = `<i class='bx bxs-file-doc'></i>`
+			icon = `<i><img src="./images/ms-office.svg"/></i>`
 			break;
 	}
 	return `<div class="content">

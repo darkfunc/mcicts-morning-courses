@@ -94,7 +94,7 @@ header h1 span {
 	box-shadow: 0 0 18px var(--shadow-color), 0 0 18px var(--shadow-color);
 }
 
-.container .content div:hover>i {
+.container .content div:hover>i, .container .content div:hover img {
 	animation: fade 2s linear;
 }
 
@@ -103,6 +103,10 @@ header h1 span {
 	color: var(--skin-color);
 }
 
+.container .content div img{
+	width: 64px;
+    height: 64px;
+}
 .container .content div span {
 	font-family: Aquire;
 	font-size: 0.9rem;
@@ -142,7 +146,7 @@ footer img:last-child {
 .wrapper .content h2 {
 	font-family: Aquire;
 	color: var(--skin-color);
-	font-size: 2rem;
+	font-size: 1.7rem;
 	text-decoration: underline;
 }
 
@@ -160,9 +164,11 @@ footer img:last-child {
 	box-shadow: 0 0 16px var(--shadow-color), 0 0 16px var(--shadow-color);
 }
 
-.wrapper .content .thumbnail i {
+.wrapper .content .thumbnail i, .wrapper .content .thumbnail img {
 	font-size: 6.4rem;
 	color: var(--skin-color);
+	width: 102.4px;
+	height: 102.4px;
 }
 
 .wrapper .content .thumbnail span {
