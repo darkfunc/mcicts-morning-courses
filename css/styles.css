@@ -63,6 +63,7 @@ header h1 span {
 	color: #dfdfdfdf;
 	font-family: Poppins, 'sans-serif';
 	text-align: center;
+	font-size: 0.875rem;
 }
 
 .container .content {
@@ -107,6 +108,7 @@ header h1 span {
 }
 
 .container .content div img{
+	transition: opacity 0.25s ease-in;
 	width: 64px;
     height: 64px;
     opacity: 0.8;
@@ -217,7 +219,9 @@ footer img:last-child {
 .back{
 	color: #71716f;
 	cursor: pointer;
+	font-size: 0.75rem;
 }
 .back:hover{
 	border-bottom: 2px solid #71716f;
+	text-decoration: none;
 }

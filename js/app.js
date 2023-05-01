@@ -62,10 +62,10 @@ function returnText(courseName, courseLink, time, instructor, description) {
 				</div>
 				<div class="text-content">
 					<p>${description}</p>
-					<button><a href="${courseLink}">Enroll "${courseName}" class now...</a></button>
+					<button><a href="${courseLink}">Enroll "${courseName}" class now</a></button>
 				</div>
                <div class="text-content">
-                 <a class="back" onclick="location.reload()">Back</a>
+                 <a class="back" onclick="location.reload()">&lt; Back</a>
                </div>
 			</div>`
 
