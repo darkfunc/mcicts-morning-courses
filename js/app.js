@@ -9,7 +9,7 @@ const courses = {
 		description: "This course is recommended for students in grades 6 to 9 who are interested in learning the basics of ICT. Through this course, you will gain a fundamental understanding of ICT and how it is used in our daily lives. You will learn essential skills for using technology effectively and safely,. At the end of the course, you will receive a certificate that attests to your proficiency in ICT fundamentals. Join us and develop your ICT skills with hands-on experience and guidance from our experienced instructors."
 	},
 	"web": {
-		courseName: "Web Design",
+		courseName: "Web Designing",
 		courseLink: "https://chat.whatsapp.com/FfcGf9C2Ict5c5kB9vXhH8",
 		instructor: "Sihilel Himsara",
 		time: "Tuesday at 6.30 AM to 7.15 AM",
@@ -40,7 +40,7 @@ function returnText(courseName, courseLink, time, instructor, description) {
 		case "Fundementals Of ICT":
 			icon = `<i class='bx bx-desktop'></i>`
 			break;
-		case "Web Design":
+		case "Web Designing":
 			icon = `<i class='bx bxl-wordpress'></i>`
 			break;
 		case "Video Editing":
@@ -64,7 +64,9 @@ function returnText(courseName, courseLink, time, instructor, description) {
 					<p>${description}</p>
 					<button><a href="${courseLink}">Enroll "${courseName}" class now...</a></button>
 				</div>
-
+               <div class="text-content">
+                 <a class="back" onclick="location.reload()">Back</a>
+               </div>
 			</div>`
 
 }

@@ -5,7 +5,7 @@
 	--bg-color: #1E1E1E;
 	--color: #fff;
 	--div-color: #2C2C2C;
-	--shadow-color: rgba(0, 0, 0, 0.25);
+	--shadow-color: rgba(0, 0, 0, 0.29);
 }
 
 * {
@@ -91,21 +91,25 @@ header h1 span {
 }
 
 .container .content div:hover {
+	--shadow-color:rgba(0, 0, 0,0.66);
 	box-shadow: 0 0 18px var(--shadow-color), 0 0 18px var(--shadow-color);
+	transition: box-shadow 0.25s ease-in;
 }
 
 .container .content div:hover>i, .container .content div:hover img {
-	animation: fade 2s linear;
+	opacity: 1;
 }
 
 .container .content div i {
 	font-size: 4rem;
 	color: var(--skin-color);
+	opacity: 0.8;
 }
 
 .container .content div img{
 	width: 64px;
     height: 64px;
+    opacity: 0.8;
 }
 .container .content div span {
 	font-family: Aquire;
@@ -141,6 +145,7 @@ footer img:last-child {
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
+	margin-bottom: 50px;
 }
 
 .wrapper .content h2 {
@@ -180,10 +185,11 @@ footer img:last-child {
 .wrapper .content .text-content {
 	width: 80%;
 	text-align: center;
+	color: lightgray;
 }
 
 .wrapper .content .text-content button {
-	margin: 50px auto;
+	margin: 60px auto;
 	background-color: var(--div-color);
 	border: 2px solid var(--skin-color);
 	border-radius: 10px;
@@ -208,20 +214,10 @@ footer img:last-child {
 	font-weight: bolder;
 }
 
-@keyframes fade {
-	0% {
-		opacity: 0;
-	}
-
-	25% {
-		opacity: 0.25;
-	}
-
-	50% {
-		opacity: 0.5;
-	}
-
-	100% {
-		opacity: 1;
-	}
+.back{
+	color: #71716f;
+	cursor: pointer;
+}
+.back:hover{
+	border-bottom: 2px solid #71716f;
 }
